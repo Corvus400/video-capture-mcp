@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/Corvus400/video-capture-mcp/compare/v0.5.1...v0.5.2) (2026-06-05)
+
+
+### Bug Fixes
+
+* correct GitHub license detection ([17c0d26](https://github.com/Corvus400/video-capture-mcp/commit/17c0d2676d9a463005099aac3545b5951dc00e99))
+
 ## [0.5.1](https://github.com/Corvus400/video-capture-mcp/compare/v0.5.0...v0.5.1) (2026-05-25)
 
 
